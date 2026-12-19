@@ -16,6 +16,7 @@ import { bespokePage } from './src/templates/pages/bespoke.mjs';
 import { aboutPage } from './src/templates/pages/about.mjs';
 import { contactPage } from './src/templates/pages/contact.mjs';
 import { notFoundPage } from './src/templates/pages/notfound.mjs';
+import { adminPage } from './src/templates/pages/admin.mjs';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, 'src');
@@ -212,6 +213,14 @@ emit(aboutPage, { nav: 'about' });
 emit(contactPage, { nav: 'contact' });
 emit(notFoundPage, { base: '/', nav: '' });
 
+// Admin inbox at /admin (README › Admin page). Built only when Supabase is set up.
+// A standalone page: not in the sitemap, and every data call is checked in Supabase.
+if (supabase) {
+  const adminVersion = createHash('sha1').update(readFileSync(path.join(SRC, 'assets', 'js', 'admin.js'))).digest('hex').slice(0, 10);
+  const admin = adminPage(baseCtx, { version: adminVersion });
+  writeFileSync(path.join(DIST, admin.path), admin.html);
+}
+
 /* --------------------------------------------------------------- assets */
 let copied = 0;
 let kept = 0;
@@ -282,8 +291,19 @@ writeFileSync(
 // Cache headers for Netlify / Cloudflare Pages (ignored by other hosts).
 writeFileSync(
   path.join(DIST, '_headers'),
-  `/assets/css/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/js/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/images/*\n  Cache-Control: public, max-age=2592000\n/assets/img/*\n  Cache-Control: public, max-age=2592000\n`,
+  `/assets/css/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/js/*\n  Cache-Control: public, max-age=31536000, immutable\n/assets/images/*\n  Cache-Control: public, max-age=2592000\n/assets/img/*\n  Cache-Control: public, max-age=2592000\n${supabase ? adminHeaders(supabase.url) : ''}`,
 );
+
+function adminHeaders(sbOrigin) {
+  const rules = [
+    'X-Robots-Tag: noindex, nofollow',
+    'Cache-Control: no-store',
+    'X-Frame-Options: DENY',
+    'Referrer-Policy: no-referrer',
+    `Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src ${sbOrigin}; frame-ancestors 'none'; base-uri 'none'; form-action 'self'`,
+  ].map((r) => `  ${r}\n`).join('');
+  return `/admin\n${rules}/admin.html\n${rules}`;
+}
 
 const ms = Date.now() - t0;
 console.log(

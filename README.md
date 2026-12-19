@@ -323,6 +323,32 @@ Test enquiries sent from a local preview are saved too. Their `page` column show
 
 ---
 
+## Admin page
+
+`/admin` is a private inbox for form enquiries. You can sign in with Google (or a password), see every enquiry, filter by status, search, change `status`, add notes and export to CSV. It is built only when Supabase is set up, it is left out of the sitemap, and its headers stop search engines from listing it.
+
+**Who can get in:** only Supabase users listed in `vellora.admins`. Each one is pinned by user id. Today that is satyamnallapu1234@gmail.com.
+
+**Set-up (once):**
+
+1. In Supabase, open **Authentication → URL Configuration → Redirect URLs** and add the admin page addresses:
+   - `https://vellora-luxury-living.mrktkings.workers.dev/admin`
+   - `http://localhost:4321/admin` (local preview)
+   - `https://velloraluxuryliving.com/admin` (once the domain is connected)
+
+   Without these, Google sign-in returns to the project's default Site URL instead.
+2. In the **SQL Editor**, run `supabase/vellora-admin.sql`. It is safe to run again. The last query lists the admins.
+
+**Add another admin:** they sign in once (Google, or a user you create in **Authentication → Users**). Then run the "Add the admin" block of `vellora-admin.sql` with their email. **Remove one:** `delete from vellora.admins where email = '…';`
+
+**How it stays safe in a shared project:**
+- The enquiries table is still private.
+- The page calls three functions, and each one checks that the caller is signed in and on the admin list.
+- Other users of the shared project get "Not authorised", even though they can sign in.
+- The page loads no third-party scripts, and enquiry text is always shown as plain text.
+
+---
+
 ## Deploying
 
 Run `npm run build`, then upload **the contents of `dist/`**. Pages use `.html` addresses (for example `/products/polari-sofa-set.html`), so no server configuration is needed.
