@@ -325,16 +325,16 @@ button.link-underline { padding: 0.5rem 0; }
 }
 
 .logo { display: inline-flex; align-items: center; gap: 0.7rem; color: inherit; }
-.logo__mark { width: 24px; height: 29px; }
+.logo__mark { width: auto; height: 38px; flex: none; }
 .logo__text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1; }
 .logo__word { font-family: var(--font-display); font-weight: 500; font-size: 1.2rem; letter-spacing: 0.3em; text-transform: uppercase; margin-right: -0.3em; }
 .logo__sub { margin-top: 0.32rem; font-size: 0.5rem; letter-spacing: 0.44em; text-transform: uppercase; opacity: 0.85; }
 @media (min-width: 1024px) {
-  .logo__mark { width: 28px; height: 34px; }
+  .logo__mark { height: 46px; }
   .logo__word { font-size: 1.45rem; }
   .logo__sub { font-size: 0.56rem; }
 }
-.logo--sm .logo__mark { width: 22px; height: 27px; }
+.logo--sm .logo__mark { height: 34px; }
 .logo--sm .logo__word { font-size: 1.1rem; }
 .logo--light { color: var(--cream); }
 

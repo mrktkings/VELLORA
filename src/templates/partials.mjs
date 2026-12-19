@@ -1,6 +1,6 @@
 // Reusable page partials: header, footer, dialogs, cards, headings.
 import { esc, money, img, cx, swatchStyle } from './lib.mjs';
-import { icon, monogram } from './icons.mjs';
+import { icon } from './icons.mjs';
 
 export const GROUP_ORDER = ['Lounge & Relax', 'Dine & Gather', 'Pool & Sun', 'Ambience'];
 
@@ -22,7 +22,7 @@ export function priceLabel(ctx, p) {
 
 export function logo(b, { cls = '', label = true } = {}) {
   return `<a class="${cx('logo', cls)}" href="${url.home(b)}"${label ? ' aria-label="Vellora Luxury Living, home"' : ''}>
-    ${monogram({ size: 34, cls: 'logo__mark' })}
+    <img class="logo__mark" src="${b}assets/img/logo-mark.png" width="143" height="192" alt="" decoding="async">
     <span class="logo__text" aria-hidden="true"><span class="logo__word">Vellora</span><span class="logo__sub">Luxury Living</span></span>
   </a>`;
 }
