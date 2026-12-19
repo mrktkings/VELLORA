@@ -1,0 +1,17 @@
+# Build output: Cloudflare rebuilds it from source on every push
+dist/
+
+# Secrets and local settings
+.env
+.env.*
+.dev.vars*
+
+# Wrangler local cache (holds account details)
+.wrangler/
+
+# Dependencies, tooling and OS files
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
