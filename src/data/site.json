@@ -1,0 +1,54 @@
+{
+  "_readme": "Edit the values below, then run `npm run build`. Anything marked TODO must be replaced with the client's real details before going live.",
+  "name": "Vellora Luxury Living",
+  "shortName": "Vellora",
+  "tagline": "The art of open-air living",
+  "url": "https://velloraluxuryliving.com",
+  "description": "Vellora Luxury Living crafts hand-woven outdoor furniture for terraces, gardens and poolsides across India — sofa sets, dining sets, swings, daybeds, loungers, fire pits, lanterns and more, made to weather every season.",
+  "locale": "en_IN",
+  "currency": "INR",
+  "showPrices": true,
+  "priceNote": "Prices are indicative. Final quotes include delivery and any customisation.",
+
+  "contact": {
+    "phoneDisplay": "+91 00000 00000",
+    "phoneHref": "+910000000000",
+    "whatsapp": "910000000000",
+    "email": "hello@velloraluxuryliving.com",
+    "addressLines": ["Vellora Experience Centre", "Visits by appointment"],
+    "hours": "Monday to Saturday, 10 am – 7 pm",
+    "_todo": "TODO: replace phone, WhatsApp number (country code + number, digits only) and address with the client's real details."
+  },
+
+  "social": {
+    "instagram": "",
+    "pinterest": "",
+    "facebook": "",
+    "youtube": "",
+    "_todo": "Add full profile URLs (e.g. https://www.instagram.com/yourhandle). Empty values are hidden on the site."
+  },
+
+  "supabase": {
+    "url": "https://wztsbgdjhpmdovyblcyt.supabase.co",
+    "publishableKey": "sb_publishable_5J5arA76gQsZ_rPCGSO4Uw_IzXlGHjA",
+    "_readme": "Optional: keeps a copy of every form enquiry in Supabase (see README › Saving enquiries in Supabase). Use the PUBLISHABLE key only, because it is published in the website code. Never paste a secret or service_role key here (the build refuses them). Leave both empty to turn this off."
+  },
+
+  "announcement": [
+    "Personal design consultations",
+    "Delivery across India",
+    "Custom sizes, weaves & fabrics"
+  ],
+
+  "promises": [
+    { "icon": "weave", "title": "Hand-woven", "text": "Every strand, by hand." },
+    { "icon": "sun", "title": "Made for Indian weather", "text": "Sun, rain and sea air." },
+    { "icon": "ruler", "title": "Made to measure", "text": "Sized to your space." },
+    { "icon": "truck", "title": "Delivered across India", "text": "To your door." }
+  ],
+
+  "reviews": [],
+  "_reviewsReadme": "Add real client testimonials as { \"quote\": \"...\", \"name\": \"...\", \"place\": \"...\" }. The testimonials section only appears when this list has entries — never publish invented reviews.",
+
+  "schemaAvailability": "https://schema.org/InStock"
+}

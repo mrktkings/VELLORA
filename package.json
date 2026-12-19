@@ -1,0 +1,21 @@
+{
+  "name": "vellora-luxury-living",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Vellora Luxury Living (velloraluxuryliving.com) — a zero-dependency static site generator.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs",
+    "start": "node build.mjs && node serve.mjs",
+    "deploy": "node build.mjs && npx --yes wrangler@4 deploy",
+    "images:inspiration": "python tools/optimize_images.py content/inspiration src/assets/images/inspiration --widths 480,720,1280 --quality 78",
+    "images:products": "python tools/optimize_images.py content/products src/assets/images/products --widths 480,720,1280 --quality 77",
+    "images:hero": "python tools/make_hero.py content/hero",
+    "og": "python tools/make_og.py",
+    "check:supabase": "node tools/check_supabase.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

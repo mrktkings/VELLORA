@@ -1,0 +1,34 @@
+{
+  "_readme": "Curated lookbook entries. `image` is a path under src/assets/images without the size suffix (use @m for the portrait hero crops). Extra photos (e.g. from Pinterest) are added automatically: see README › Adding inspiration images.",
+  "spaces": [
+    { "slug": "terrace", "name": "Terrace" },
+    { "slug": "poolside", "name": "Poolside" },
+    { "slug": "garden", "name": "Garden" },
+    { "slug": "balcony", "name": "Balcony" },
+    { "slug": "evening", "name": "After dark" }
+  ],
+  "items": [
+    { "image": "hero/coastal-terrace@m", "space": "terrace", "product": "polari-sofa-set", "alt": "Polari sofa set on a clifftop terrace above the sea" },
+    { "image": "products/athan-sofa-set/1", "space": "terrace", "product": "athan-sofa-set", "alt": "Athan sofa set on a whitewashed terrace overlooking the sea" },
+    { "image": "products/mazzi-swing/4", "space": "garden", "product": "mazzi-swing", "alt": "Couple relaxing on the two-seat Mazzi swing in a tropical garden" },
+    { "image": "hero/poolside@m", "space": "poolside", "product": "sadwrn-sun-lounger", "alt": "Rope-woven Sadwrn lounger beside a villa pool" },
+    { "image": "products/remar-lounge-set/2", "space": "balcony", "product": "remar-lounge-set", "alt": "Remar lounge chairs on a terrace with views of the coastline" },
+    { "image": "hero/rooftop-evening", "space": "evening", "product": "yuli-gazebo", "alt": "Yuli gazebo and lounge seating on a rooftop at dusk" },
+    { "image": "products/akin-dining-set/3", "space": "garden", "product": "akin-dining-set", "alt": "Akin dining set laid for lunch beside a garden pool" },
+    { "image": "products/glow-orb-fire-pit/3", "space": "evening", "product": "glow-orb-fire-pit", "alt": "Glow Orb fire pit warming a rooftop lounge above the city lights" },
+    { "image": "products/willa-sofa-set/2", "space": "garden", "product": "willa-sofa-set", "alt": "Willa sofa set beneath a timber pergola in a lush garden" },
+    { "image": "hero/terrace-golden-hour@m", "space": "poolside", "product": "alano-sofa-set", "alt": "Alano sofa set on a stone terrace by the pool at golden hour" },
+    { "image": "products/fabel-floor-lantern/3", "space": "evening", "product": "fabel-floor-lantern", "alt": "Woven Fabel lantern glowing beside an outdoor dinner table" },
+    { "image": "products/kalpa-lounge-set/2", "space": "balcony", "product": "kalpa-lounge-set", "alt": "Kalpa lounge chairs on a balcony overlooking the sea" },
+    { "image": "products/ipatiy-gazebo/2", "space": "poolside", "product": "ipatiy-gazebo", "alt": "Ipatiy gazebo with drapes beside an infinity pool" },
+    { "image": "products/jara-sofa-set/3", "space": "terrace", "product": "jara-sofa-set", "alt": "Jara sofa set on a sunlit terrace above the Mediterranean" },
+    { "image": "products/naaru-swing/4", "space": "garden", "product": "naaru-swing", "alt": "Naaru cocoon swing on a garden lawn" },
+    { "image": "hero/mediterranean", "space": "terrace", "product": "parlak-sofa-set", "alt": "Parlak sofa set with breakfast on a stone-walled terrace" },
+    { "image": "products/lenki-planter/3", "space": "balcony", "product": "lenki-planter", "alt": "Rope-woven Lenki planter beside an outdoor sofa" },
+    { "image": "products/minto-lounge-set/1", "space": "balcony", "product": "minto-lounge-set", "alt": "Minto lounge chairs on a hillside terrace" },
+    { "image": "products/cal-daybed/1", "space": "poolside", "product": "cal-daybed", "alt": "Sage-green Cal daybed on a terrace by the sea" },
+    { "image": "products/hall-dining-set/3", "space": "garden", "product": "hall-dining-set", "alt": "Friends sharing a meal at the Hall dining set in a garden" },
+    { "image": "products/takei-floor-lantern/2", "space": "evening", "product": "takei-floor-lantern", "alt": "Reading by the warm light of a woven Takei lantern" },
+    { "image": "products/rocio-bar-set/1", "space": "balcony", "product": "rocio-bar-set", "alt": "Rocío bar set on a seaside terrace" }
+  ]
+}

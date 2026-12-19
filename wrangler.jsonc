@@ -1,0 +1,10 @@
+// Cloudflare deployment: serves the built site in dist/ as static assets.
+// Deploy with `npm run deploy` (builds first). _headers in dist/ is applied automatically.
+{
+  "name": "vellora-luxury-living",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
